@@ -1,0 +1,12 @@
+numpy
+pandas
+scikit-learn
+scipy
+torch
+transformers
+datasets
+evaluate
+accelerate
+wordfreq
+sentencepiece
+jupyter
