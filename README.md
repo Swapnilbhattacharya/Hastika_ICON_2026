@@ -6,10 +6,7 @@ Implementation accompanying the paper:
 Detection and Target Classification**
 
 
-Paper ID: 489
-
----
-
+Paper ID: 489 <br>
 Paper Title: HASTIKA: Kannada-English Code-Mixed Hate Speech Detection and Target Classification
 
 Authors: Swapnil Bhattacharya and Alisha Gurudutt Nayak
