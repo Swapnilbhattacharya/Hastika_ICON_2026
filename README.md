@@ -28,15 +28,9 @@ Team: EnsembleNinjas
 | Task B – Weighted ensemble with class biases | 0.6253 |
 
 ## Notebooks
-
-- Task_A_Final.ipynb: Binary hate speech classification
-  using lexical and transformer-based ensembles.
-
-- Task_A_Earlier_Experiment.ipynb: Earlier
-  five-model stacking experiment.
-
-- Task_B_Final.ipynb: Six-category hate speech
-  target classification.
+- [HASTIKA_TaskA_Final.ipynb](notebooks/Task%20A/HASTIKA_TaskA_Final.ipynb): Final ten-model Task A Binary hate speech classification using lexical and transformer   based ensembles.
+- [Hastika_TaskA_prev version.ipynb](notebooks/Task%20A/Hastika_TaskA_prev%20version.ipynb): Earlier five-model stacking Task A experiment.
+- [HASTIKA_TaskB_Final.ipynb](notebooks/Task%20B/HASTIKA_TaskB_Final.ipynb): Task B Six-category hate speech target classification experiment.
 
 ## Reproducibility
 
