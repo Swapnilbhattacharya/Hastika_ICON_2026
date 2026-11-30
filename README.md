@@ -30,9 +30,10 @@ Manipal Academy of Higher Education, India.
 | Task B – Weighted ensemble with class biases | 0.6253 |
 
 ## Notebooks
-- [HASTIKA_TaskA_Final.ipynb](notebooks/Task%20A/HASTIKA_TaskA_Final.ipynb): Final ten-model Task A Binary hate speech classification using lexical and transformer   based ensembles.
-- [Hastika_TaskA_prev version.ipynb](notebooks/Task%20A/Hastika_TaskA_prev%20version.ipynb): Earlier five-model stacking Task A experiment.
-- [HASTIKA_TaskB_Final.ipynb](notebooks/Task%20B/HASTIKA_TaskB_Final.ipynb): Task B Six-category hate speech target classification experiment.
+- [Hastika_TaskA_Final.ipynb](notebooks/Task%20A/Hastika_TaskA_Final.ipynb): Final ten-model Task A binary hate speech classification experiment.
+- [Hastika_TaskA_prev_version.ipynb](notebooks/Task%20A/Hastika_TaskA_prev_version.ipynb): Earlier five-model stacking experiment for Task A.
+- [HASTIKA_TaskB_Final.ipynb](notebooks/Task%20B/HASTIKA_TaskB_Final.ipynb): Six-category hate speech target classification experiment.
+- [HASTIKA_TaskB_Final_updated.ipynb](notebooks/Task%20B/HASTIKA_TaskB_Final_updated.ipynb): Task B experiment with additional fold-local temperature calibration sensitivity analysis.
 
 ## Reproducibility
 
